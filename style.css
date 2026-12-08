@@ -1,0 +1,29 @@
+body {
+    font-family:Arial, sans-serif;
+    margin: 0px;
+    background-color: #75add7;
+
+
+}
+
+.welcome-screen{
+    min-height: 100vh; /* vh means viewport (visible area) height */
+    display: flex; /* uses a flexbox to arrange contents */
+    flex-direction: column; /* dictates flex contents be in a column */
+    align-items: center; 
+    justify-content: center; /* centers contents vertically */
+    padding: 24px;
+    text-align: center;
+}
+
+[hidden] {
+    display: none;
+}
+
+button {
+    padding: 15px;
+    font-size: 20px;
+}
+
+
+
