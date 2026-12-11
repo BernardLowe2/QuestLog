@@ -7,7 +7,7 @@ startButton.addEventListener('click', function () {
     checklistScreen.hidden = false;
 });
 
-const addForm = document.getElementById('addForm'); // these establish that this file should access those elements from index
+const addForm = document.getElementById('addQuest'); // these establish that this file should access those elements from index
 const itemInput = document.getElementById('itemInput');
 const checklist = document.getElementById('checklist');
 addForm.addEventListener('submit', function (event) { // i believe this is waiting for input to be submitted
@@ -15,17 +15,33 @@ addForm.addEventListener('submit', function (event) { // i believe this is waiti
 
     const itemText = itemInput.value.trim(); // cuts off spaces on either end of input
 
-    if (itemText !== '') {  // checks if input is empty or not, and adds it to list below the field.
-        const listItem = document.createElement('li'); // a new item in list is created
-        listItem.textContent = itemText;
-        checklist.appendChild(listItem); // adds the new item
-
-        itemInput.value = ''; // Clear the input field
+    if (itemText !== '') {
+        createQuest(itemText);
+        itemInput.value = '';
     }
 });
 
+function createQuest(itemText) { //creates quest
+    const listItem = document.createElement('li');
+    listItem.textContent = itemText; // assigns textcontent as the input parameter
+
+    const removeQuest = document.createElement('button'); // creates a button to remove the quest
+    removeQuest.textContent = 'Abandon';
+
+    removeQuest.addEventListener('click', function () { //creates a listener to remove an item
+        listItem.remove();
+    });
+
+    listItem.appendChild(removeQuest);
+    checklist.appendChild(listItem);
+
+}
+
+
+
 /*
 
-const 
+const removeQuest = document.getElementById('removeQuest');
+const questComplete = document.getElementById('questComplete');
 
 */

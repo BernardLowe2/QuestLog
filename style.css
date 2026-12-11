@@ -24,6 +24,41 @@ body {
     text-align: center;
 }
 
+
+#addQuest {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 10px;
+    gap: 8px;
+}
+.inputLabel {
+    font-size: 20px;
+    color: #bdb3b3;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    margin-bottom: 5px;
+    text-align: center;
+}
+.inputRow {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 100px;
+    gap: 12px;
+}
+.acceptButtonText {
+    width: 100px;
+}
+
+#checklist { /*this is style of the entire list on the quest log screen*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+
+
 [hidden] {
     display: none;
 }

@@ -20,12 +20,15 @@
 
     <section id="checklistScreen" hidden>
         <h1 class="QuestLogTitle">Here is your Quest Log!</h1>
-        <form id="addForm"> <!--a form is a group of controls (such as labels, adding/removing items, buttons) together-->
-            <!--label is obvs a label, input type determines what type the user will give,
-            and the input id ties the type to the label-->
-            <label for="itemInput">New item:</label>
-            <input type="text" id="itemInput" name="itemInput">
-            <button type="submit">Add Item</button>
+        <form id="addQuest"> <!---form = group of controls(labels, buttons)-->
+            <!-- id allows form to be ref'd and changed in style.css and app.js-->
+            <div class="inputLabel">
+                <label for="itemInput">Add Quest:</label>
+            </div>
+            <div class="inputRow">  <!--contains input field and submit button-->
+                <input type="text" id="itemInput" name="itemInput">
+                <button class="acceptButton" type="submit">Accept</button>
+            </div>
         </form>
         <!---- ul stands for unordered list of items -->
         <ul id="checklist"></ul>
