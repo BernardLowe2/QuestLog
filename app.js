@@ -24,9 +24,13 @@ addForm.addEventListener('submit', function (event) { // i believe this is waiti
 function createQuest(itemText) { //creates quest
     const listItem = document.createElement('li');
     listItem.textContent = itemText; // assigns textcontent as the input parameter
+    listItem.style.display = 'flex';
+    listItem.style.alignItems = 'center';
+    listItem.style.gap = '12px';
 
     const removeQuest = document.createElement('button'); // creates a button to remove the quest
     removeQuest.textContent = 'Abandon';
+    removeQuest.className = 'abandonButton';
 
     removeQuest.addEventListener('click', function () { //creates a listener to remove an item
         listItem.remove();

@@ -69,6 +69,11 @@ body {
     width: 100px;
 }
 
+.abandonButton {
+    padding: 8px 16px;
+    font-size: 16px;
+}
+
 #checklist { /*this is style of the entire list on the quest log screen*/
     position: relative;
     isolation: isolate;
@@ -97,9 +102,14 @@ body {
 
 
 
-button {
+button {  
+    /*global properties for all current&future buttons */
     padding: 15px;
     font-size: 20px;
+    font-family: 'Friz Quadrata';
+    color:#f4df9b;
+    background-color:#5a1f1f;
+    border:#451616 outset 3px;
 }
 
 
